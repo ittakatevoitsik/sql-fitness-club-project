@@ -73,7 +73,7 @@ WITH subscription_payment_stats AS (
         subscription_id,
         SUM(amount) FILTER (
     WHERE payment_status = 'completed'
-) AS total_paid
+) AS total_paid,
         COUNT(*) FILTER (
             WHERE payment_status = 'completed'
         ) AS completed_payments_count
