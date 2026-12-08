@@ -11,7 +11,7 @@ INNER JOIN subscriptions
 INNER JOIN membership_plans
     ON subscriptions.membership_plan_id = membership_plans.membership_plan_id
 ORDER BY clients.last_name;
---Запрос 2. Какие тренировки проводятся и во сколько проводятся и кто их ведёт, включая тренировки без назначенного тренера?
+--Запрос 2. Какие тренировки проводятся и кто их ведёт?
 SELECT
     workouts.workout_id,
     workouts.workout_name,
